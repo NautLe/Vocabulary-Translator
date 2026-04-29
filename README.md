@@ -1,95 +1,94 @@
-# Vocabulary Translator 
+# Vocabulary Translator 🌍
 
-A multilingual vocabulary learning and translation web application that helps users build vocabulary and practice translations in **English**, **German**, and **Chinese**.
+## Overview
+Vocabulary Translator is a multilingual vocabulary learning web application that allows users to manage and test vocabulary in three languages:
+
+- English
+- German
+- Chinese
+
+Users can type a word in English and receive its translation in German and Chinese.
 
 ## Features
 
-- 📚 Add new vocabulary words
-- ✏️ Edit existing words
-- ❌ Delete words
-- 🔍 View saved vocabulary list
-- 🌐 Translate words across three languages:
-  - English
-  - German
-  - Chinese
-- 🧠 Vocabulary test feature for practice
-- 🔄 Type a word in English and automatically get translations in German and Chinese
+### Vocabulary Management (CRUD)
+- Add new words
+- View saved vocabulary
+- Edit existing words
+- Delete words
 
-## Purpose
+### Translation
+- English to German translation
+- English to Chinese translation
+- Store multilingual vocabulary in one place
 
-This project is designed to support language learning by allowing users to create and manage their own vocabulary collection while testing their knowledge through interactive quizzes.
-
-## How It Works
-
-Users can:
-
-1. Add a new English word  
-2. Automatically store/display its German and Chinese translations  
-3. Manage vocabulary using CRUD operations:
-   - Create
-   - Read
-   - Update
-   - Delete
-4. Take vocabulary tests to improve memorization
-
-## Screenshots
-
-### Vocabulary List
-(Add your screenshot here)
+### Vocabulary Test
+- Interactive word testing feature
+- Practice and improve memorization
+- Test knowledge across three languages
 
 ## Technologies Used
+### Frontend
+- Vue.js
+- HTML
+- CSS
+- JavaScript
 
-- Ruby on Rails
-- HTML / CSS
-- SQLite (or your database)
-- Bootstrap (if used)
+### Backend
+- Node.js
+- Express.js
 
-## Installation
+### Database
+- MongoDB
 
-Clone the repository:
+## Project Structure
+frontend/
+- Vocabulary UI
+- Word forms
+- Test interface
 
-```bash
-git clone https://github.com/yourusername/vocabulary-translator.git
-```
+server/
+- API routes
+- Controllers
+- Models
 
-Go into the project folder:
+## How to Run
 
-```bash
-cd vocabulary-translator
-```
-
-Install dependencies:
-
-```bash
-bundle install
-```
-
-Run database migrations:
-
-```bash
-rails db:migrate
-```
-
-Start the server:
+Clone repository:
 
 ```bash
-rails server
+git clone https://github.com/NautLe/Vocabulary-Translator.git
 ```
 
-Open:
+Install frontend:
 
 ```bash
-http://localhost:3000
+cd front-end
+npm install
+npm run serve
 ```
+
+Run backend:
+
+```bash
+cd server
+npm install
+node server.js
+```
+
+## Main Functions
+✔ Add vocabulary  
+✔ Edit vocabulary  
+✔ Delete vocabulary  
+✔ Translate words  
+✔ Test vocabulary knowledge
 
 ## Future Improvements
-
-- Add pronunciation/audio
-- Support more languages
-- User login and personal vocabulary sets
-- Flashcards mode
+- Add pronunciation support
+- More languages
+- User accounts
+- Flashcards
 - Progress tracking
 
 ## Author
-
 Developed by Tuan Le
